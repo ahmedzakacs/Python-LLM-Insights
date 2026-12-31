@@ -12,4 +12,4 @@ Python for AI:
 - Python provides the foundation for developing AI-powered applications.
 - Concepts like data structures, validation and asynchronous programming help build more reliable and efficient systems.
 
-Learn-Build-Innovate-Repeat
+"Learn-Build-Innovate-Repeat"
